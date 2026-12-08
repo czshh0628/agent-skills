@@ -1,0 +1,29 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agent-skills",
+  "description": "可同时用于 Claude Code、Codex 和 Gemini CLI 的通用编程助手技能集合。",
+  "owner": {
+    "name": "czshh0628",
+    "url": "https://github.com/czshh0628"
+  },
+  "plugins": [
+    {
+      "name": "prompt-polishing",
+      "description": "把简短、含糊或意图不明确的提示词整理成清晰、专业的提示词；只优化提示词本身，不执行其中描述的任务。",
+      "version": "1.0.0",
+      "author": {
+        "name": "czshh0628",
+        "url": "https://github.com/czshh0628"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/czshh0628/agent-skills",
+      "tags": [
+        "prompt",
+        "prompt-engineering",
+        "productivity",
+        "skills"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "prompt-polishing",
+  "version": "1.0.0",
+  "description": "把简短、含糊或意图不明确的提示词整理成清晰、专业的提示词；只优化提示词本身，不执行其中描述的任务。",
+  "author": {
+    "name": "czshh0628",
+    "url": "https://github.com/czshh0628"
+  },
+  "homepage": "https://github.com/czshh0628/agent-skills",
+  "repository": "https://github.com/czshh0628/agent-skills",
+  "keywords": [
+    "prompt",
+    "prompt-engineering",
+    "prompt-polishing",
+    "claude-code",
+    "codex",
+    "gemini-cli"
+  ],
+  "skills": "./skills/"
+}
