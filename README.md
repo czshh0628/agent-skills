@@ -5,6 +5,7 @@
 当前包含：
 
 - `prompt-polishing`：把简短、含糊或意图不明确的提示词整理成清晰、专业的提示词。只润色提示词本身，不执行其中描述的任务。
+- `code-search`：在代码库中按内容、符号、文件名或文件类型检索代码，统一使用 ripgrep；缺少 `rg` 时先安装再继续检索。
 
 ## 仓库结构
 
@@ -18,9 +19,11 @@
 ├── gemini-extension.json  # Gemini CLI 扩展清单
 ├── GEMINI.md              # Gemini CLI 常驻上下文
 ├── skills/
-│   └── prompt-polishing/
-│       ├── SKILL.md       # 技能主指令
-│       └── README.md
+│   ├── prompt-polishing/
+│   │   ├── SKILL.md       # 技能主指令
+│   │   └── README.md
+│   └── code-search/
+│       └── SKILL.md       # 技能主指令
 ├── assets/
 │   └── icon.svg
 └── README.md
@@ -31,6 +34,8 @@
 ## 安装
 
 以下命令假设仓库发布在 `czshh0628/agent-skills`。如果实际用户名或仓库名不同，请同步替换命令和各个清单中的对应地址。
+
+安装插件后会一并提供 `prompt-polishing` 和 `code-search` 两个技能。
 
 ### Claude Code
 
@@ -67,6 +72,14 @@ Gemini CLI 会自动发现 `skills/` 下的技能，并加载 `GEMINI.md` 作为
 ```
 
 技能只返回润色后的提示词，不会执行其中描述的任务。
+
+需要检索代码时，直接提出查找需求即可自动触发 `code-search`。例如：
+
+```text
+在当前项目里找一下用户登录接口的实现，并定位相关测试文件。
+```
+
+技能会先确认 `ripgrep` 可用，再执行检索；缺少 `rg` 时按官方方式安装后继续。
 
 ## 本地安装
 
