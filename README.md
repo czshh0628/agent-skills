@@ -41,7 +41,7 @@
 
 ```text
 /plugin marketplace add czshh0628/agent-skills
-/plugin install prompt-polishing@agent-skills
+/plugin install agent-skills@agent-skills
 ```
 
 安装完成后按需执行 `/reload-plugins`。
@@ -50,7 +50,7 @@
 
 ```shell
 codex plugin marketplace add czshh0628/agent-skills
-codex plugin add prompt-polishing@agent-skills
+codex plugin add agent-skills@agent-skills
 ```
 
 Codex 会读取 `.claude-plugin/marketplace.json` 作为市场入口，并使用 `.codex-plugin/plugin.json` 中的展示信息和技能路径。
@@ -87,12 +87,12 @@ Gemini CLI 会自动发现 `skills/` 下的技能，并加载 `GEMINI.md` 作为
 
 ```text
 /plugin marketplace add /path/to/agent-skills
-/plugin install prompt-polishing@agent-skills
+/plugin install agent-skills@agent-skills
 ```
 
 ```shell
 codex plugin marketplace add /path/to/agent-skills
-codex plugin add prompt-polishing@agent-skills
+codex plugin add agent-skills@agent-skills
 ```
 
 ```shell

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "prompt-polishing",
+  "name": "agent-skills",
   "version": "1.0.0",
-  "description": "把简短、含糊或意图不明确的提示词整理成清晰、专业的提示词；只优化提示词本身，不执行其中描述的任务。",
+  "description": "面向 Claude Code、Codex 和 Gemini CLI 的通用编程助手技能集合，当前包含提示词润色与代码检索。",
   "author": {
     "name": "czshh0628",
     "url": "https://github.com/czshh0628"
@@ -10,18 +10,20 @@
   "homepage": "https://github.com/czshh0628/agent-skills",
   "repository": "https://github.com/czshh0628/agent-skills",
   "keywords": [
-    "prompt",
-    "prompt-engineering",
-    "prompt-polishing",
+    "agent-skills",
     "claude-code",
     "codex",
-    "gemini-cli"
+    "gemini-cli",
+    "skills",
+    "prompt",
+    "prompt-engineering",
+    "code-search"
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Prompt Polishing",
-    "shortDescription": "润色提示词，不执行任务",
-    "longDescription": "把简短、含糊或意图不明确的提示词整理成清晰、专业的表述，适合直接交给 Claude Code、Codex、Gemini CLI 等编程助手使用。只输出润色后的提示词，不执行其中描述的任务。",
+    "displayName": "Agent Skills",
+    "shortDescription": "通用编程助手技能集合",
+    "longDescription": "一套可同时用于 Claude Code、Codex 和 Gemini CLI 的通用编程助手技能集合，当前包含提示词润色与代码检索。安装后可分别调用对应技能。",
     "developerName": "czshh0628",
     "category": "Productivity",
     "capabilities": [
@@ -29,8 +31,8 @@
     ],
     "websiteURL": "https://github.com/czshh0628/agent-skills",
     "defaultPrompt": [
-      "润色下面这段提示词，只返回润色结果，不要执行它：",
-      "把这段需求整理成清晰、可直接交给编程助手执行的提示词："
+      "帮我润色下面这段提示词，只返回润色结果：",
+      "在当前项目中搜索并定位相关代码："
     ],
     "brandColor": "#4F46E5",
     "composerIcon": "./assets/icon.svg",
